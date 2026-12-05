@@ -1,6 +1,6 @@
 # Marxify
 
-A C++/Win32 GUI client for the picture rearranger from `imagemorph.py`.
+A C++/Win32 GUI client for the picture rearranger.
 
 Every pixel of the source picture travels to the place where a pixel of the
 same brightness rank sits in the target picture, so the source picture
