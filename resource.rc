@@ -1,0 +1,4 @@
+// Fonts are embedded so Marxify.exe stays a single file.
+101 RCDATA "fonts/Geist-Regular.ttf"
+102 RCDATA "fonts/Geist-Medium.ttf"
+103 RCDATA "fonts/Geist-SemiBold.ttf"
